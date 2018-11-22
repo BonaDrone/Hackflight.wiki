@@ -1,5 +1,5 @@
 If you connect your drone to Bonadrone platform and a message like shown below appear it means that you must update your firmware version to continue using the drone. 
-![New version available](http://52.169.143.43:8080/images/wiki-images/new-version-available.jpg)
+![New version available](http://52.169.143.43:8080/images/wiki-images/new-version-available.jpg | width=100)
 
 In order to update the flight controller firmware to the last version you have to follow the next steps below:
 
