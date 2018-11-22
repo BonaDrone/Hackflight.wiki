@@ -1,1 +1,1 @@
-Welcome to the Hackflight wiki!
+Welcome to the Wiki for Bonadrone Flight Controller and Bonadrone educational platform
