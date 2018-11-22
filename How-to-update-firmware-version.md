@@ -1,4 +1,4 @@
-If you connect your drone to Bonadrone platform and a message like shown below appear it means that you must update your firmware version to continue using the drone. 
+If you connect your BonadroneFC to the platform and it appeards a message like the one shown below, itmeans that you must update your firmware version.
 
 ![New version available](http://52.169.143.43:8080/images/wiki-images/new-version-available.jpg)
 
