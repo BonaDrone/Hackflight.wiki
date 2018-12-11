@@ -11,5 +11,5 @@ In order to update the flight controller firmware to the latest version you shou
 5. Go to "Firmware" section and select your Mosquito version and if your drone has the position board included.
 6. Press the button "Load Firmware" and wait.
 
-![New version available](http://52.169.143.43:8080/images/wiki-images/download-new-firmware-dialog.jpg)
+![New version available](http://52.169.143.43:8080/images/wiki-images/firmware-screen.jpg)
 
