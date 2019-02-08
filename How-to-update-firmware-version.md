@@ -6,7 +6,7 @@ In order to update the flight controller firmware to the latest version you shou
 
 1. Disconnect the FC from Bonadrone's platform and unplug the USB cable from the PC
 2. If the FC is also being powered with a battery, disconnect the battery from the FC
-3. Maintain pressed the FC button labeled "BTN" as shown in the image below
+3. Maintain pressed the FC button labeled as "BTN"
 4. Connect via USB the FC to Bonadrone's platform
 5. Go to "Firmware" section and select your Mosquito version and if your drone has the position board included.
 6. Press the button "Load Firmware" and wait.
